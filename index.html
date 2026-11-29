@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root { --gold:#b58a42; --deep:#193b43; --ink:#283234; --sand:#f7f3ec; --white:#fff; }
+    :root { --gold:#b58a42; --deep:#237d69; --ink:#283234; --sand:#f3faf6; --white:#fff; }
     * { box-sizing:border-box; }
     body { margin:0; color:var(--ink); font-family:'Noto Serif JP',serif; line-height:1.9; background:var(--sand); }
     .review-note { padding:10px 18px; text-align:center; color:#664b27; background:#fff4c5; font-size:.82rem; letter-spacing:.08em; }
@@ -27,21 +27,26 @@
     h2 { margin:0; font-size:clamp(1.65rem,4vw,2.6rem); font-weight:500; line-height:1.5; }
     .intro p { max-width:700px; margin:30px auto 0; font-size:1.05rem; }
     .sun-note { max-width:730px; margin:40px auto 0; padding:24px 30px; border-left:3px solid var(--gold); background:#fff; text-align:left; }
-    .schedule { padding:85px 0 100px; background:#173940 url('images/schedule-retreat3.jpeg') center/cover fixed; position:relative; color:#fff; }
-    .schedule::before { content:''; position:absolute; inset:0; background:rgba(12,31,36,.88); }
+    .schedule { padding:85px 0 100px; background:linear-gradient(135deg,#65caa7 0%,#31967d 100%); position:relative; color:#fff; }
+    .schedule::before { content:''; position:absolute; inset:0; background:rgba(18,104,84,.22); }
     .schedule .wrap { position:relative; z-index:1; }
-    .schedule .kicker { color:#e8c985; }
+    .schedule .kicker { color:#f5d995; }
     .schedule-head { text-align:center; margin-bottom:42px; }
     .days { display:grid; gap:24px; }
-    .day { padding:34px 34px 30px; border:1px solid rgba(232,201,133,.4); border-radius:16px; background:rgba(255,255,255,.07); backdrop-filter:blur(10px); }
-    .day-label { display:flex; gap:16px; align-items:baseline; padding-bottom:18px; border-bottom:1px solid rgba(255,255,255,.2); }
-    .day-number { color:#e8c985; font-family:Outfit,sans-serif; font-size:.78rem; font-weight:600; letter-spacing:.16em; }
+    .day { position:relative; overflow:hidden; padding:34px 34px 30px; border:1px solid rgba(255,255,255,.48); border-radius:16px; background-position:center; background-size:cover; box-shadow:0 18px 36px rgba(11,83,66,.16); }
+    .day::before { content:''; position:absolute; inset:0; background:linear-gradient(110deg,rgba(11,63,52,.78),rgba(11,63,52,.46)); }
+    .day > * { position:relative; z-index:1; }
+    .day-1 { background-image:url('images/schedule/day1-forest.jpeg'); }
+    .day-2 { background-image:url('images/schedule/day2-hibiscus.jpeg'); }
+    .day-3 { background-image:url('images/schedule/day3-ocean.jpeg'); }
+    .day-label { display:flex; gap:16px; align-items:baseline; padding-bottom:18px; border-bottom:1px solid rgba(255,255,255,.35); }
+    .day-number { color:#f5d995; font-family:Outfit,sans-serif; font-size:.78rem; font-weight:600; letter-spacing:.16em; }
     .day h3 { margin:0; font-size:1.55rem; font-weight:500; }
     .flow { list-style:none; margin:23px 0 0; padding:0; }
-    .flow li { padding:13px 0 13px 28px; position:relative; border-bottom:1px solid rgba(255,255,255,.12); }
+    .flow li { padding:13px 0 13px 28px; position:relative; border-bottom:1px solid rgba(255,255,255,.18); }
     .flow li:last-child { border-bottom:0; }
-    .flow li::before { content:'◌'; position:absolute; left:0; color:#e8c985; }
-    .sub { display:block; margin-top:5px; color:rgba(255,255,255,.75); font-size:.9rem; }
+    .flow li::before { content:'◌'; position:absolute; left:0; color:#f5d995; }
+    .sub { display:block; margin-top:5px; color:rgba(255,255,255,.88); font-size:.9rem; }
     .footnote { margin:32px 0 0; padding:18px 22px; border-radius:10px; background:rgba(232,201,133,.12); font-size:.92rem; }
     .experience { padding:100px 0; background:#fff; }
     .experience-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; margin-top:42px; }
@@ -94,7 +99,7 @@
           <h2>3日間の過ごし方</h2>
         </div>
         <div class="days">
-          <article class="day">
+          <article class="day day-1">
             <div class="day-label"><span class="day-number">DAY 1</span><h3>石垣島にほどけていく日</h3></div>
             <ul class="flow">
               <li>前泊の方と離島ターミナルで集合</li>
@@ -105,7 +110,7 @@
             </ul>
           </article>
 
-          <article class="day">
+          <article class="day day-2">
             <div class="day-label"><span class="day-number">DAY 2</span><h3>からだと心を、ゆるめる日</h3></div>
             <ul class="flow">
               <li>砂浜を散歩・ラジオ体操・軽いストレッチ体操</li>
@@ -116,7 +121,7 @@
             </ul>
           </article>
 
-          <article class="day">
+          <article class="day day-3">
             <div class="day-label"><span class="day-number">DAY 3</span><h3>持ち帰るものを、見つける日</h3></div>
             <ul class="flow">
               <li>砂浜を散歩・ストレッチ体操・ラジオ体操</li>
